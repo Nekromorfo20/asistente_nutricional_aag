@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets//css/styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/markdown-it@14.1.1/dist/markdown-it.min.js"></script>
+    <script src="./assets/js/main.js" defer></script>
+    <link rel="icon" type="image/png" href="./assets/img/icon-dieta.png" />
+    <title>Asistente de dieta semanal</title>
+</head>
+<body>
+
+    <header class="chat__header">
+        <img class="header__icon" src="./assets/img/icon-dieta.png" />
+        <h1 class="header__title">Asistente de dieta semanal con IA</h1>
+    </header>
+
+    <section class="chat">
+        <div class="chat__messages">
+            <!-- Cargar los mensajes -->
+             <div class="chat__message chat__message--bot">
+                ¡Hola! soy tu asistente nutricionista para crear tu dieta semanal personalizada.
+                ¡Empezamos! <strong>¿Cuanto pesas actualmente (kg)?</strong>
+             </div>
+        </div>
+
+        <div class="chat__input-group">
+            <input
+                type="text"
+                id="inpuText"
+                class="chat__input"
+                placeholder="¿Te puedo ayudar con tu dieta de esta semana?"
+            />
+            <button type="button" class="chat__button" id="resButton">Responder</button>
+        </div>
+    </section>
+    
+</body>
+</html>
